@@ -1,0 +1,57 @@
+[
+  {
+    "id": "u1",
+    "name": "Ajay Katkuri",
+    "email": "student@portal.com",
+    "password": "student123",
+    "role": "student",
+    "rollNo": "21A91A0501",
+    "branch": "CSE (Data Science)",
+    "semester": 5,
+    "cgpa": 9.2,
+    "attendance": 91,
+    "enrolledCourses": ["c101", "c102", "c104"]
+  },
+  {
+    "id": "u2",
+    "name": "Priya Sharma",
+    "email": "priya@portal.com",
+    "password": "priya123",
+    "role": "student",
+    "rollNo": "21A91A0512",
+    "branch": "CSE",
+    "semester": 5,
+    "cgpa": 8.7,
+    "attendance": 85,
+    "enrolledCourses": ["c101", "c103"]
+  },
+  {
+    "id": "u3",
+    "name": "Dr. Rina Kapoor",
+    "email": "admin@portal.com",
+    "password": "admin123",
+    "role": "admin",
+    "rollNo": null,
+    "branch": "Administration",
+    "semester": null,
+    "cgpa": null,
+    "attendance": null,
+    "enrolledCourses": []
+  },
+  {
+    "id": "u4",
+    "name": "Karan Verma",
+    "email": "faculty@portal.com",
+    "password": "faculty123",
+    "role": "faculty",
+    "employeeId": "FAC1042",
+    "department": "Computer Science",
+    "designation": "Assistant Professor",
+    "rollNo": null,
+    "branch": null,
+    "semester": null,
+    "cgpa": null,
+    "attendance": null,
+    "enrolledCourses": []
+  }
+]

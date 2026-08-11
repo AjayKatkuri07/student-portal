@@ -1,0 +1,30 @@
+[
+  {
+    "id": "a1",
+    "title": "Mid-Semester Exams Schedule Released",
+    "date": "2026-08-05",
+    "category": "Academics",
+    "message": "The mid-semester examination timetable has been published on the notice board. Please check your slot allocation."
+  },
+  {
+    "id": "a2",
+    "title": "Placement Drive - TCS NQT",
+    "date": "2026-08-08",
+    "category": "Placements",
+    "message": "TCS NQT registrations are open till August 20th. Eligible students must register through the placement cell portal."
+  },
+  {
+    "id": "a3",
+    "title": "Library Timings Extended",
+    "date": "2026-08-01",
+    "category": "General",
+    "message": "Library will now remain open till 9 PM on weekdays to support exam preparation."
+  },
+  {
+    "id": "a4",
+    "title": "Hackathon Registrations Open",
+    "date": "2026-08-09",
+    "category": "Events",
+    "message": "Register for the 24-hour campus hackathon happening on August 25-26. Team size: 2-4 members."
+  }
+]

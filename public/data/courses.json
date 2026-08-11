@@ -1,0 +1,57 @@
+[
+  {
+    "id": "c101",
+    "code": "CS301",
+    "name": "Data Structures & Algorithms",
+    "instructor": "Dr. Rina Kapoor",
+    "credits": 4,
+    "semester": 5,
+    "schedule": "Mon, Wed, Fri - 09:00 AM",
+    "seatsAvailable": 12,
+    "description": "Core DSA concepts including trees, graphs, and dynamic programming."
+  },
+  {
+    "id": "c102",
+    "code": "CS305",
+    "name": "Database Management Systems",
+    "instructor": "Prof. Anil Mehta",
+    "credits": 3,
+    "semester": 5,
+    "schedule": "Tue, Thu - 11:00 AM",
+    "seatsAvailable": 8,
+    "description": "Relational databases, SQL, normalization and transactions."
+  },
+  {
+    "id": "c103",
+    "code": "CS310",
+    "name": "Operating Systems",
+    "instructor": "Dr. Sunita Rao",
+    "credits": 4,
+    "semester": 5,
+    "schedule": "Mon, Wed - 02:00 PM",
+    "seatsAvailable": 0,
+    "description": "Process scheduling, memory management, concurrency and deadlocks."
+  },
+  {
+    "id": "c104",
+    "code": "CS402",
+    "name": "Web Technologies",
+    "instructor": "Prof. Karan Verma",
+    "credits": 3,
+    "semester": 6,
+    "schedule": "Tue, Thu - 09:30 AM",
+    "seatsAvailable": 15,
+    "description": "HTML, CSS, JavaScript, React and full stack fundamentals."
+  },
+  {
+    "id": "c105",
+    "code": "CS405",
+    "name": "Computer Networks",
+    "instructor": "Dr. Meera Iyer",
+    "credits": 3,
+    "semester": 6,
+    "schedule": "Wed, Fri - 01:00 PM",
+    "seatsAvailable": 5,
+    "description": "OSI model, TCP/IP, routing and network security basics."
+  }
+]
