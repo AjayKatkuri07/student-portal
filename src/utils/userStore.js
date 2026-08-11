@@ -5,7 +5,7 @@
  * relative fetches work the same in dev and in a production build
  * served behind the same host.
  */
-
+const API_URL = import.meta.env.VITE_API_URL || ''
 async function parseOrThrow(res) {
   if (!res.ok) {
     let message = `Request failed (${res.status})`;
@@ -30,13 +30,13 @@ async function getUsers(filters = {}) {
     if (value) params.set(key, value);
   });
   const query = params.toString();
-  const res = await fetch(`/api/users${query ? `?${query}` : ""}`);
+  const res = await fetch(`${API_URL}/api/users${query ? `?${query}` : ""}`)
   return parseOrThrow(res);
 }
 
 /** Adds a new student/faculty record, persisted server-side. */
 async function addUser(user) {
-  const res = await fetch("/api/users", {
+  const res = await fetch(`${API_URL}/api/users`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(user),
@@ -46,13 +46,13 @@ async function addUser(user) {
 
 /** Deletes a student/faculty record by id. */
 async function deleteUser(id) {
-  const res = await fetch(`/api/users/${id}`, { method: "DELETE" });
+  const res = await fetch(`${API_URL}/api/users/${id}`, { method: "DELETE" });
   return parseOrThrow(res);
 }
 
 /** Partially updates a user record (e.g. CGPA, attendance). */
 async function updateUser(id, patch) {
-  const res = await fetch(`/api/users/${id}`, {
+  const res = await fetch(`${API_URL}/api/users/${id}`, {
     method: "PATCH",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(patch),
@@ -62,7 +62,7 @@ async function updateUser(id, patch) {
 
 /** Validates credentials against the server and returns the user (no password). */
 async function login(email, password) {
-  const res = await fetch("/api/auth/login", {
+  const res = await fetch(`${API_URL}/api/auth/login`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({ email, password }),

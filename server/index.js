@@ -138,6 +138,6 @@ app.get("/api/announcements", async (req, res) => {
   res.json(announcements);
 });
 
-app.listen(PORT, () => {
-  console.log(`Student Portal API running at http://localhost:${PORT}`);
+app.listen(PORT, "0.0.0.0", () => {
+  console.log(`Student Portal API running on port ${PORT}`);
 });
